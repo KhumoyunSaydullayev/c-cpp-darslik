@@ -54,7 +54,7 @@ const TRANSLATIONS = {
         "cppImpl": "C++ tili kodi (C++20)",
         "searchPlaceholder": "Mavzulardan qidiriş...",
         "clearBtn": "Tozalaş",
-        "courseOutline": "📚 Kurs Mundarijasi",
+        "courseOutline": "Kurs mundarijasi",
         "modulesBadge": "21 ta modul",
         "prevTopic": "Oldingi mavzu",
         "nextTopic": "Keyingi mavzu",
@@ -270,10 +270,10 @@ function renderModulesAccordion() {
     container.innerHTML = "";
 
     const SECTIONS = {
-        1: { uz: "🧭 Asoslar: sanoq va algoritm" },
-        4: { uz: "⚙️ C va C++: dasturlaş asoslari" },
-        16: { uz: "🔧 C tili: çuqurlaştirilgan" },
-        19: { uz: "🏛️ C++ va OOP" }
+        1: { uz: "Asoslar: sanoq va algoritm" },
+        4: { uz: "C va C++: dasturlaş asoslari" },
+        16: { uz: "C tili: çuqurlaştirilgan" },
+        19: { uz: "C++ va OOP" }
     };
 
     PROGRAMMING_COURSE.forEach(mod => {
