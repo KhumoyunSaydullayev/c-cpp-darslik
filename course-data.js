@@ -1,7 +1,7 @@
 /**
  * PROGRAMMING I (C & C++) - W3SCHOOLS USLUBIDAGI TO'LIQ KURS BAZASI
  * Kimyo International University in Tashkent (KIUT)
- * Muallif: Humoyun Saydullayev
+ * Muallif: Khumoyun Saydullayev
  * 15 ta to'liq semestr moduli
  */
 

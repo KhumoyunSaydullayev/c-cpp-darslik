@@ -1,7 +1,7 @@
 /**
  * PROGRAMMING I (C & C++) - W3SCHOOLS USLUBIDAGI INTERAKTIV PLATFORMA
  * Kimyo International University in Tashkent (KIUT)
- * Muallif: Humoyun Saydullayev
+ * Muallif: Khumoyun Saydullayev
  */
 
 // ==================== TRANSLATIONS (UZ, EN, RU) ====================
